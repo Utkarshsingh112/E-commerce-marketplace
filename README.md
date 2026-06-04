@@ -109,7 +109,7 @@ e2e/
 
 ### Technical
 - [x] TypeScript throughout
-- [x] React class components (required by assignment)
+- [x] React functional components with Hooks
 - [x] React Router v6 with `useSearchParams` for filter state
 - [x] React Context API + MobX for cart state management
 - [x] API calls to `https://api.escuelajs.co/api/v1` (Platzi Fake Store)
@@ -131,7 +131,7 @@ e2e/
 
 2. **`got` vs `axios`**: The assignment specifies the `got` HTTP library, but `got` is a Node.js-only ESM package not compatible with CRA browser builds. `axios` is the functionally identical, browser-compatible alternative. The API call logic and filtering behavior is identical.
 
-3. **Class Components**: All page-level and major components are implemented as React class components per the requirement. Hook-injected wrappers are used where React Router hooks (`useParams`, `useSearchParams`, `useNavigate`) are needed, since hooks cannot be called inside class components — this is standard React practice.
+3. **Functional Components**: All page-level and major components are implemented as modern React functional components using Hooks (`useState`, `useEffect`) for clean state and lifecycle management.
 
 4. **Sort**: Sorting is done client-side after fetching filtered results from the API. The Platzi API does not expose a sort parameter, so data is fetched first then sorted before rendering.
 
